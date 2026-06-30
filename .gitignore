@@ -1,0 +1,26 @@
+# Qt 编译产物
+build/
+build-*/
+*.o
+*.obj
+Makefile
+Makefile.*
+*.user
+*.user.*
+debug/
+release/
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.exe
+*.qm
+
+# Qt Creator 相关
+*.autosave
+*.pro.user
+
+# CMake(如果你用的是 CMake 构建)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
